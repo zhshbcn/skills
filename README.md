@@ -14,6 +14,7 @@
 | [`testcase-design-markdown`](./testcase-design-markdown/) | 根据需求设计固定层级的测试用例，并输出可评审、可导入 XMind 的 Markdown 文件。 |
 | [`testcase-markdown-to-xmind`](./testcase-markdown-to-xmind/) | 将符合约定层级的测试用例 Markdown 转换为本地 `.xmind` 文件。 |
 | [`weather-query`](./weather-query/) | 查询中国区县级实况天气（高德数据），支持多区县并发；依赖 `typer-demo` 命令（其所在目录加入 `Path`）与 `AMAP_API_KEY`（高德 key）环境变量。 |
+| [`typer-demo-tools`](./typer-demo-tools/) | 本地工具集：时间戳/时区换算、二维码生成、测试数据造数（手机号/身份证/银行卡/姓名）；依赖 `Path` 中的 `typer-demo` 命令（见 zhshbcn/typer-demo）。 |
 
 ## 安装 `testcase-markdown-to-xmind`
 
