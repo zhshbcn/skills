@@ -5,27 +5,22 @@ description: 查询中国区县级实况天气（高德数据）。当用户询�
 
 # 天气实况查询
 
-通过 `typer-demo.exe` 调用高德 API 查询区县级实况天气，输出 JSON。
-exe 的路径**不写死**，由环境变量 `TYPER_DEMO_EXE` 提供。
+通过 `typer-demo` 命令行工具调用高德 API 查询区县级实况天气，输出 JSON。
+工具的所在目录已配置在用户 `Path` 环境变量中，直接用命令名调用即可，**不要写绝对路径**。
 
 ## 前置检查
 
-调用前先确认环境变量 `TYPER_DEMO_EXE` 已设置（值为 exe 绝对路径）。
-若未设置，**不要猜测或拼造路径**，告知用户执行（把路径换成实际构建产物位置）：
-
-```powershell
-setx TYPER_DEMO_EXE "D:\Code\Python\typer-demo\dist\typer-demo.exe"
-```
-
-然后重开终端再试。exe 的来源与一键打包见 https://github.com/zhshbcn/typer-demo 。
+若 `typer-demo` 命令不存在（不在 PATH 中），**不要猜测或拼造路径**，告知用户：
+typer-demo 的 exe 所在目录（默认构建产物为 typer-demo 仓库的 `dist\`）需要加入用户 `Path`
+环境变量并重开终端。exe 的来源与一键打包见 https://github.com/zhshbcn/typer-demo 。
 
 ## 调用方式
 
 ```powershell
-& $env:TYPER_DEMO_EXE weather <地址1> <地址2> ... --json
+typer-demo weather <地址1> <地址2> ... --json
 ```
 
-Git Bash 下等价写法：`"$TYPER_DEMO_EXE" weather <地址...> --json`
+Git Bash 下写法相同。
 
 - 支持多个地址并发查询（空格分隔）
 - 地址精确到区县效果最好；同名地名（如"朝阳"、"鼓楼"）务必加城市前缀，如 `北京市朝阳区`、`南京市鼓楼区`
