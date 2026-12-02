@@ -13,7 +13,7 @@
 | --- | --- |
 | [`testcase-design-markdown`](./testcase-design-markdown/) | 根据需求设计固定层级的测试用例，并输出可评审、可导入 XMind 的 Markdown 文件。 |
 | [`testcase-markdown-to-xmind`](./testcase-markdown-to-xmind/) | 将符合约定层级的测试用例 Markdown 转换为本地 `.xmind` 文件。 |
-| [`weather-query`](./weather-query/) | 查询中国区县级实况天气（高德数据），支持多区县并发；依赖本机构建的 typer-demo.exe 与 `AMAP_API_KEY` 环境变量。 |
+| [`weather-query`](./weather-query/) | 查询中国区县级实况天气（高德数据），支持多区县并发；依赖 `TYPER_DEMO_EXE`（exe 路径）与 `AMAP_API_KEY`（高德 key）环境变量。 |
 
 ## 安装 `testcase-markdown-to-xmind`
 
@@ -57,7 +57,7 @@ npx skills add https://github.com/zhshbcn/skills --skill testcase-markdown-to-xm
 
 ## 安装 `weather-query`
 
-此 skill 依赖本机构建的 `typer-demo.exe`（见 [zhshbcn/typer-demo](https://github.com/zhshbcn/typer-demo) 仓库，`build.ps1` 一键打包）及高德开放平台 API key（写入 `AMAP_API_KEY` 用户环境变量）。路径与配置细节见 [weather-query/SKILL.md](./weather-query/SKILL.md)。
+此 skill 不写死 exe 路径，通过环境变量定位：`TYPER_DEMO_EXE`（typer-demo.exe 绝对路径，见 [zhshbcn/typer-demo](https://github.com/zhshbcn/typer-demo) 仓库 `build.ps1` 打包产物）与 `AMAP_API_KEY`（高德开放平台 API key）。配置细节见 [weather-query/SKILL.md](./weather-query/SKILL.md)。
 
 安装本仓库 skill：
 
