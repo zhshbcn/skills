@@ -1,6 +1,6 @@
 ---
 name: typer-demo-tools
-description: 命令行工具集 typer-demo：时间戳与时区换算（timestamp）、二维码生成（qrcode）、测试数据造数（randdata：手机号/身份证/银行卡/姓名）、区县级实况天气并发查询（weather，高德数据）。当用户需要时间戳转换、日期计算、时区换算、生成二维码、造测试数据/样例数据、查询天气气温时使用。
+description: 处理时间戳/日期/时区换算、生成二维码、造测试数据（手机号/身份证/银行卡/姓名）、查询中国区县级实况天气时使用。由 typer-demo 命令行工具集实现，工具细节见正文。
 ---
 
 # typer-demo 工具集
