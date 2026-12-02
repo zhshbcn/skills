@@ -13,8 +13,7 @@
 | --- | --- |
 | [`testcase-design-markdown`](./testcase-design-markdown/) | 根据需求设计固定层级的测试用例，并输出可评审、可导入 XMind 的 Markdown 文件。 |
 | [`testcase-markdown-to-xmind`](./testcase-markdown-to-xmind/) | 将符合约定层级的测试用例 Markdown 转换为本地 `.xmind` 文件。 |
-| [`weather-query`](./weather-query/) | 查询中国区县级实况天气（高德数据），支持多区县并发；依赖 `typer-demo` 命令（其所在目录加入 `Path`）与 `AMAP_API_KEY`（高德 key）环境变量。 |
-| [`typer-demo-tools`](./typer-demo-tools/) | 本地工具集：时间戳/时区换算、二维码生成、测试数据造数（手机号/身份证/银行卡/姓名）；依赖 `Path` 中的 `typer-demo` 命令（见 zhshbcn/typer-demo）。 |
+| [`typer-demo-tools`](./typer-demo-tools/) | 工具集 typer-demo：时间戳/时区换算、二维码生成、测试数据造数（手机号/身份证/银行卡/姓名）、区县级实况天气并发查询（高德）；依赖 `Path` 中的 `typer-demo` 命令（见 zhshbcn/typer-demo），weather 另需 `AMAP_API_KEY`。 |
 
 ## 安装 `testcase-markdown-to-xmind`
 
@@ -55,16 +54,6 @@ npx skills add https://github.com/zhshbcn/skills --skill testcase-markdown-to-xm
 ```
 
 `npx skills add` 负责安装 skill，不会安装 XMind CLI；CLI 必须先通过 `npm install -g @xmindltd/xmind-cli` 全局安装。
-
-## 安装 `weather-query`
-
-此 skill 直接以命令名调用 `typer-demo`（见 [zhshbcn/typer-demo](https://github.com/zhshbcn/typer-demo) 仓库，`build.ps1` 打包产物）：把 exe 所在目录（默认 `dist\`）加入用户 `Path` 环境变量，另需 `AMAP_API_KEY`（高德开放平台 API key）。配置细节见 [weather-query/SKILL.md](./weather-query/SKILL.md)。
-
-安装本仓库 skill：
-
-```bash
-npx skills add https://github.com/zhshbcn/skills --skill weather-query -y
-```
 
 ## 使用说明
 
